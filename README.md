@@ -1,10 +1,9 @@
-# نورة — مطوّرة ومُدرّبة تقنية | Web • Mobile • Data  💻📚🧭
+# نورة — مهندسة برمجيات | Web • Mobile • Data  💻📚🧭
 
-> أساعد طلاب الجامعات ومنتسبي المعسكرات على الفهم والبناء الذاتي عبر **تدريس 1:1، مراجعة كود، تصحيح أخطاء، وإرشاد مشاريع**—بدون تنفيذ الأعمال المُقيّمة.
+> أساعد طلاب الجامعات ومنتسبي المعسكرات على الفهم والبناء الذاتي عبر ** مراجعة كود، تصحيح أخطاء، حل تكاليف الجامعة وعمل مشاريع التخرج وإرشاد مشاريع**—.
 
 [![واتساب](https://img.shields.io/badge/WhatsApp-تواصل-25D366?logo=whatsapp&logoColor=white)](https://wa.me/966592511771)
-[![Email](https://img.shields.io/badge/Email-hello%40example.com-blue?logo=gmail)](#contact)
-[![Website](https://img.shields.io/badge/Site-GitHub%20Pages-000?logo=githubpages)](#)
+
 
 ---
 
